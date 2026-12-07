@@ -1,6 +1,6 @@
 # Proyecto de Desarrollo de Software (PDS)
 
-![Login VcT Web App](images/login-vct-web-app.png)
+![Login VcT Web App](https://github.com/ICC752-Proyecto-Desarrollo-de-Software/.github/blob/main/images/login-vct-web-app.png)
 
 * ICC752
 * Fábrica VcT (PDS - A)
